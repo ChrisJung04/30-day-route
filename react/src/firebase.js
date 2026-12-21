@@ -1,0 +1,19 @@
+// Connects the app to the same Firebase project used in Project 5.
+import { initializeApp } from 'firebase/app';
+import { getAuth } from 'firebase/auth';
+import { getFirestore } from 'firebase/firestore';
+
+const firebaseConfig = {
+  apiKey: 'AIzaSyANFD_7T0y_R7vPspNrD0Fnaffa2vsXmvk',
+  authDomain: 'dayroute-42d79.firebaseapp.com',
+  projectId: 'dayroute-42d79',
+  storageBucket: 'dayroute-42d79.firebasestorage.app',
+  messagingSenderId: '786963340638',
+  appId: '1:786963340638:web:3a73887dc8311da1ad43cf',
+  measurementId: 'G-TDYCR4HYHJ'
+};
+
+const app = initializeApp(firebaseConfig);
+
+export const auth = getAuth(app);
+export const db = getFirestore(app);
