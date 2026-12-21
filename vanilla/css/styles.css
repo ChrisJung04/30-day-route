@@ -464,7 +464,7 @@ form .button {
   color: var(--paper);
 }
 
-/* ---------- Project 4: buttons, cards and messages added by JavaScript ---------- */
+/* Project 4: buttons, cards and messages added by JavaScript */
 
 /* Cards are buttons on the Find Your Route page, so reset the default button look. */
 button.card {
@@ -521,7 +521,7 @@ button.card {
   margin-bottom: 1rem;
 }
 
-/* ---------- Project 5: account window, spinner and status messages ---------- */
+/* Project 5: account window, spinner and status messages */
 
 /* Messages that show what is happening: working (with spinner), success, error. */
 .status {

@@ -20,7 +20,7 @@ const IMAGE_SIZE = {
 };
 
 
-/* ---------- Small helpers for building elements ---------- */
+/* Small helpers for building elements */
 
 // Creates an element with an optional class name and optional text.
 // tagName: string, className: string ('' for none), text: string (optional).
@@ -116,7 +116,7 @@ function createSection(title, text) {
 }
 
 
-/* ---------- Pieces of the Step 3 route page ---------- */
+/* Pieces of the Step 3 route page */
 
 // Adds up the nights for every stop on a route.
 // stops: array of { nights: number }. Returns the total as a number.
@@ -234,7 +234,7 @@ function createFigure(src, alt, captionText, backupSrc) {
 }
 
 
-/* ---------- Updating the page ---------- */
+/* Updating the page */
 
 // Changes the big header title, the tagline under it, and the browser tab title.
 // title, tagline: strings.
@@ -281,7 +281,7 @@ function showContent(newElements, moveFocus) {
 }
 
 
-/* ---------- The three steps ---------- */
+/* The three steps */
 
 // Step 3: shows the full 30-day route for one region.
 // tripType, region: objects from the JSON.
@@ -382,7 +382,7 @@ function startApp(tripTypes) {
 }
 
 
-/* ---------- Loading the data ---------- */
+/* Loading the data */
 
 // Shows a spinner and a loading message while the route data downloads from Firebase.
 function renderLoading() {

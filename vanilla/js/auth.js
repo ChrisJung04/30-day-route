@@ -37,7 +37,7 @@ const firstCheck = new Promise((resolve) => {
 });
 
 
-/* ---------- Where to go after logging in ---------- */
+/* Where to go after logging in */
 
 // Moves to another page only once, even if two pieces of code ask at the same time
 // (the login button and the login listener both react to a new login).
@@ -71,7 +71,7 @@ function sendToHome() {
 }
 
 
-/* ---------- The account window ---------- */
+/* The account window */
 
 // Shows one panel (login or account) and hides the other.
 // panelName: one of the keys in PANEL_TITLES.
@@ -116,7 +116,7 @@ function finishLogin(email) {
 }
 
 
-/* ---------- Logging in and out ---------- */
+/* Logging in and out */
 
 // Logs in with a Google account in a popup window. The first time someone
 // does this, Firebase creates their account, so this is also the sign up.
@@ -158,7 +158,7 @@ function handleLogout() {
 }
 
 
-/* ---------- Keeping the page in sync with the login state ---------- */
+/* Keeping the page in sync with the login state */
 
 // Updates every account button, label and the Home account box for the user.
 // user: the Firebase user, or null when logged out.
@@ -230,7 +230,7 @@ export function requireUser() {
 }
 
 
-/* ---------- Connecting buttons ---------- */
+/* Connecting buttons */
 
 function setUpAccountControls() {
     document.querySelectorAll('.open-account').forEach((button) => {
